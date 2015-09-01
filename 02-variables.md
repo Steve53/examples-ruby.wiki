@@ -1,5 +1,4 @@
-Demonstrates declaring and initializing variables of several types. Demonstrates performing operations on variables and printing the values
-of variables.
+View the [source code](/Steve53/examples-ruby/blob/master/02-variables/variables.rb).
 
 File
 
@@ -17,6 +16,9 @@ Interpreter
     irb(main):004:0> puts "#{m} Edward #{n} is #{a} years old."
     Steve Edward Perry is 3 years old.
     => nil
+
+Demonstrates declaring and initializing variables of several types. Demonstrates performing operations on variables and printing the values
+of variables.
 
 In Ruby, a variable is an object. That is, a variable
 is an instance of a class:

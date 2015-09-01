@@ -1,4 +1,4 @@
-Demonstrates how to define functions and call them.
+View the [source code](/Steve53/examples-ruby/blob/master/03-functions/functions.rb).
 
 File
 
@@ -14,6 +14,9 @@ Interpreter
     irb(main):004:0> greeting
     Hello
     => nil
+
+Demonstrates declaring and initializing variables of several types. Demonstrates performing operations on variables and printing the values
+of variables.Demonstrates how to define functions and call them.
 
 Some people say Ruby has no functions, only methods. Others
 use *function* to mean the kind of methods we define in

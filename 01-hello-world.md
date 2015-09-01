@@ -1,4 +1,4 @@
-Prints Hello world.
+View the [source code](/Steve53/examples-ruby/blob/master/01-hello-world/hello-world.rb).
 
 File
 
@@ -11,6 +11,8 @@ Interpreter
     Hello world
     => nil
     irb
+
+Prints Hello world.
 
 **puts** is a method in the
 [Kernel](http://ruby-doc.org/core-2.2.3/Kernel.html)
