@@ -15,8 +15,7 @@ Interpreter
     Hello
     => nil
 
-Demonstrates declaring and initializing variables of several types. Demonstrates performing operations on variables and printing the values
-of variables.Demonstrates how to define functions and call them.
+Demonstrates how to define functions and call them.
 
 Some people say Ruby has no functions, only methods. Others
 use *function* to mean the kind of methods we define in
